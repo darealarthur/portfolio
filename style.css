@@ -8,9 +8,6 @@
     padding: 0;
     font-family: 'Micro';
 }
-.header-txt {
-    text-align: center;
-}
 .who-am-i {
     display: flex;
     justify-content: space-around;
