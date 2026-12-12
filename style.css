@@ -1,0 +1,97 @@
+@charset "UTF";
+@font-face {
+    font-family: 'Micro';
+    src: url('assets/Microgramma\ D\ Extended\ Bold.otf') format(opentype);
+}
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Micro';
+}
+.header-txt {
+    text-align: center;
+}
+.who-am-i {
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid black;
+    width: 50%;
+    margin: 5dvh auto;
+    padding: 5dvh;
+    transition: .5s;
+    transition-timing-function: cubic-bezier(.28,1.05,.85,1.09);
+}
+.who-am-i:hover {
+    transform: scaleX(125%) scaleY(125%);
+    margin: 10dvh auto;
+    border: 3px solid black;
+}
+.profile-picture {
+    height: 15dvw;
+}
+.basic-information {
+    display: flex;
+    flex-direction: column;
+}
+button {
+    width: 75%;
+    height: 20%;
+    margin: auto;
+    border: none;
+    background-color: black;
+    color: white;
+    transition: .5s;
+    transition-timing-function: cubic-bezier(.28,1.05,.85,1.09);
+}
+button:hover {
+    transform: scaleX(125%) scaleY(250%);
+
+}
+.knowledge {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+    width: 50%;
+    margin: 5dvh auto;
+    padding: 5dvh;
+    transition: .5s;
+    transition-timing-function: cubic-bezier(.28,1.05,.85,1.09);
+}
+.knowledge:hover {
+    transform: scaleX(125%) scaleY(125%);
+    margin: 10dvh auto;
+    border: 3px solid black;
+}
+.icons img {
+    height: 2em;
+}
+.projects {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    width: 50%;
+    margin: 5dvh auto;
+    padding: 5dvh;
+    transition: .5s;
+    transition-timing-function: cubic-bezier(.28,1.05,.85,1.09);
+}
+.projects:hover {
+    transform: scaleX(125%) scaleY(125%);
+    margin: 10dvh auto;
+    border: 3px solid black;
+}
+.links a {
+    color: orange;
+    text-decoration: none;
+}
+.projects-marks {
+    background-color: rgb(255, 0, 0);
+    color: white;
+}
+.white-black {
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 217, 255);
+    padding: 5px 5px 5px 0px;
+}
