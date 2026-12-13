@@ -8,6 +8,10 @@
     padding: 0;
     font-family: 'Micro';
 }
+*::selection {
+    color: black;
+    background-color: transparent;
+}
 .who-am-i {
     display: flex;
     justify-content: space-around;
@@ -17,6 +21,10 @@
     padding: 5dvh;
     transition: .5s;
     transition-timing-function: cubic-bezier(.28,1.05,.85,1.09);
+}
+.who-am-i a {
+    color: white;
+    text-decoration: none;
 }
 .who-am-i:hover {
     transform: scaleX(125%) scaleY(125%);
@@ -80,7 +88,7 @@ button:hover {
     border: 3px solid black;
 }
 .links a {
-    color: orange;
+    color: black;
     text-decoration: none;
 }
 .projects-marks {
